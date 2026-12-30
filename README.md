@@ -18,5 +18,6 @@ On souhaite développer un système multi-agant, qui permet d’observer un étu
 
 ## Architecture proposée
 <img width="2880" height="1400" alt="Main" src="https://github.com/user-attachments/assets/19ecf127-aa24-4569-9e7a-9638416da8ca" />
-## Base de données trouvées
+
+## Base de données trouvées   
 DAiSEE: 9068 extraits vidéo de 112 utilisateurs, annotés notamment pour l'engagement, frustration et l'ennui.
