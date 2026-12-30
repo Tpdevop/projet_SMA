@@ -1,2 +1,2 @@
-# projet_SMA
-un projet du SMA et Deep Learning sur la Détection et classification des intrusions réseau par apprentissage automatique : étude comparative
+# projet_SMA_AA
+Système multi-agents d’apprentissage adaptatif : fusion de signaux d’engagement, orchestration par un LLM et contrôle des décisions par un agent garde-fou
